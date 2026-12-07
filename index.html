@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aishwarya K S – Full Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#edf1ee;--surface:#f8faf8;--ink:#14213d;--muted:#4f5d73;--rule:#b9c8c0;--accent:#0f6b63;--code-bg:#14213d;--code-ink:#e6edf5;--code-key:#7fd6c9;
+--serif:"Newsreader",Georgia,serif;--sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a1a;--surface:#142423;--ink:#e6edf0;--muted:#9fb1b5;--rule:#2b4240;--accent:#5fd0c2;--code-bg:#08100f;--code-ink:#dbe7ea;--code-key:#5fd0c2;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1a1a;--surface:#142423;--ink:#e6edf0;--muted:#9fb1b5;--rule:#2b4240;--accent:#5fd0c2;--code-bg:#08100f;--code-ink:#dbe7ea;--code-key:#5fd0c2;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.top{padding:28px 0 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:15px}
+header.top nav{display:flex;gap:20px;flex-wrap:wrap}
+header.top a{color:var(--muted);text-decoration:none}
+header.top a:hover{color:var(--ink);text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;padding:72px 0 80px;align-items:center}
+h1{font:600 clamp(44px,7vw,76px)/1.02 var(--serif);letter-spacing:-.02em;margin:0 0 12px}
+.role{font:500 22px/1.3 var(--serif);color:var(--accent);margin:0 0 24px}
+.lede{max-width:34em;color:var(--muted);margin:0 0 28px}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border:1.5px solid var(--ink);border-radius:6px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.demo{background:var(--surface);border:1.5px solid var(--ink);border-radius:8px;overflow:hidden}
+.demo h2{font:600 15px/1.3 var(--sans);margin:0;padding:14px 18px;border-bottom:1px solid var(--rule)}
+.qs{display:flex;flex-direction:column;padding:6px 10px;border-bottom:1px solid var(--rule)}
+.qs button{all:unset;cursor:pointer;padding:9px 10px;border-radius:6px;font-size:15px;color:var(--muted);box-sizing:border-box}
+.qs button:hover{background:var(--bg)}
+.qs button[aria-pressed="true"]{color:var(--ink);font-weight:600;background:var(--bg)}
+pre{margin:0;padding:16px 18px;background:var(--code-bg);color:var(--code-ink);font:400 13.5px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto;white-space:pre-wrap}
+pre b{color:var(--code-key);font-weight:600}
+.res{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{padding:9px 18px;text-align:left;border-bottom:1px solid var(--rule);white-space:nowrap}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+th{font-weight:600;color:var(--muted)}
+.note{margin:0;padding:10px 18px;font-size:13px;color:var(--muted)}
+section{padding:56px 0;border-top:1.5px solid var(--ink)}
+section>.wrap>h2{font:600 34px/1.15 var(--serif);margin:0 0 32px;letter-spacing:-.01em}
+.job{display:grid;grid-template-columns:200px 1fr;gap:32px}
+.job .when{color:var(--muted);font-size:15px}
+.job h3{font:600 22px/1.3 var(--serif);margin:0 0 2px}
+.job .org{color:var(--muted);margin:0 0 14px}
+ul{margin:0;padding-left:1.2em}
+li{margin:0 0 8px;max-width:62ch}
+.plain{margin-top:36px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1.5px solid var(--ink);border-radius:8px;background:var(--surface)}
+.proj{padding:26px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.proj:nth-child(2n){border-right:0}
+.proj:nth-last-child(-n+2){border-bottom:0}
+.proj h3{font:600 20px/1.3 var(--serif);margin:0 0 8px}
+.proj p{margin:0 0 10px;color:var(--muted);font-size:16px}
+.proj .stack{font-size:14px;color:var(--accent);font-weight:600;margin:0}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 56px}
+.skills h3{font:600 17px/1.3 var(--sans);margin:0 0 6px}
+.skills p{margin:0;color:var(--muted)}
+.edu{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 56px}
+.edu h3{font:600 20px/1.3 var(--serif);margin:0 0 4px}
+.edu p{margin:0;color:var(--muted)}
+.contact p{font:500 clamp(24px,4vw,36px)/1.3 var(--serif);margin:0 0 20px;max-width:22em}
+footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--rule)}
+@media (max-width:820px){
+.hero{grid-template-columns:1fr;gap:40px;padding:48px 0 56px}
+.job,.skills,.edu,.projects{grid-template-columns:1fr}
+.job{gap:8px}
+.proj{border-right:0!important;border-bottom:1px solid var(--rule)!important}
+.proj:last-child{border-bottom:0!important}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<strong>Aishwarya K S</strong>
+<nav aria-label="Sections"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<div class="hero">
+<div>
+<h1>Aishwarya K S</h1>
+<p class="role">Full Stack Developer</p>
+<p class="lede">I build and maintain web applications for a US-based accounting platform, from the SQL Server queries to the browser screen. Over two years I’ve taken features from requirements to deployment, using C#, ASP.NET Web API and JavaScript. Based in Abu Dhabi.</p>
+<div class="links">
+<a class="btn primary" href="mailto:ksaishwarya218@gmail.com">Email me</a>
+<a class="btn" href="https://linkedin.com/in/aishwarya-k-s" rel="noopener">LinkedIn</a>
+</div>
+</div>
+
+<div class="demo" aria-labelledby="demo-title">
+<h2 id="demo-title">Ask a question, get SQL: my natural-language-to-SQL project</h2>
+<div class="qs" id="qs"></div>
+<pre id="sql" aria-live="polite"></pre>
+<div class="res" id="res"></div>
+<p class="note">Sample data for illustration only.</p>
+</div>
+</div>
+
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div class="job">
+<div class="when">Mar 2024 – present</div>
+<div>
+<h3>Full Stack Developer</h3>
+<p class="org">Murthy Immigration Services Pvt Ltd.</p>
+<ul>
+<li>Design, build and maintain REST APIs and full-stack modules for a US-based accounting platform in C#, ASP.NET Web API, JavaScript and SQL Server.</li>
+<li>Deliver core financial and reporting features from requirements through deployment, including workflow closure, standardized reporting and record tracking.</li>
+<li>Moved desktop application modules to the web: redesigned the UI and rebuilt the business logic and database interactions for the browser.</li>
+<li>Write and optimize SQL Server queries and stored procedures.</li>
+<li>Test features through functional and UI testing, then log and retest defects until closure.</li>
+<li>Debug production issues, improving stability and performance, and handle accounting-related issues from analysis to resolution.</li>
+<li>Train and onboard new team members on the application, its workflows, and the development and testing process.</li>
+</ul>
+</div>
+</div>
+<div class="job plain">
+<div class="when">Nov – Dec 2022</div>
+<div>
+<h3>Java Developer Intern</h3>
+<p class="org">Zephyr Technologies, Mangalore</p>
+<ul><li>Applied core Java and object-oriented programming to real development tasks.</li></ul>
+</div>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<div class="projects">
+<div class="proj"><h3>TAP – The Accounting Project</h3><p>Full-stack accounting web application for US-based accounting staff, covering core financial workflows with accurate data handling.</p><p class="stack">C#, ASP.NET Web API, JavaScript, SQL Server</p></div>
+<div class="proj"><h3>Natural Language to SQL</h3><p>Turns plain-English business questions into SQL with the OpenAI API, runs them through a C# Web API, and shows results in a JavaScript front end for non-technical users.</p><p class="stack">OpenAI API, C#, JavaScript</p></div>
+<div class="proj"><h3>Technical Support Application</h3><p>Client-facing web app for technical support workflows. I own development, bug fixes, enhancements and stakeholder coordination.</p><p class="stack">Front end, back end, database, testing</p></div>
+<div class="proj"><h3>Employer Information Application</h3><p>Client-facing web app for managing employer information. I own development, bug fixes, enhancements and stakeholder coordination.</p><p class="stack">Front end, back end, database, testing</p></div>
+<div class="proj"><h3>Laboratory Model Website</h3><p>MCA major project: a site for browsing and booking lab models.</p><p class="stack">Web application</p></div>
+<div class="proj"><h3>Student Result Management System</h3><p>MCA minor project: delivers examination results to students in a simple, accessible format.</p><p class="stack">Web application</p></div>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="skills">
+<div><h3>Front end</h3><p>HTML5, CSS3, JavaScript, responsive design, cross-browser compatibility</p></div>
+<div><h3>Back end</h3><p>C#, ASP.NET Web API, REST APIs, C# WinForms (analysis and migration), Java, Python</p></div>
+<div><h3>Database</h3><p>SQL Server, stored procedures, joins, subqueries, query optimization</p></div>
+<div><h3>Testing</h3><p>Manual testing, Selenium WebDriver, SDLC and STLC, test case design, defect tracking</p></div>
+<div><h3>Tools</h3><p>Visual Studio, Eclipse, Git</p></div>
+<div><h3>AI</h3><p>Prompt engineering, OpenAI API, ChatGPT and Claude for coding, debugging and test case generation</p></div>
+</div>
+</div></section>
+
+<section id="education"><div class="wrap">
+<h2>Education</h2>
+<div class="edu">
+<div><h3>Master of Computer Applications</h3><p>Shree Devi Institute of Technology, 2021–2023. GPA 84.7</p></div>
+<div><h3>Bachelor of Science</h3><p>Field Marshal KM Cariappa College, 2018–2021. GPA 74.64</p></div>
+</div>
+<p class="note" style="padding:24px 0 0">Completed a crowd testing project for e-commerce and telecom with Q-Spiders, Bangalore (Aug 2023). Languages: English, Kannada, Malayalam, Tamil.</p>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>Contact</h2>
+<p>Have a role or project in mind? Send me a note.</p>
+<div class="links">
+<a class="btn primary" href="mailto:ksaishwarya218@gmail.com">ksaishwarya218@gmail.com</a>
+<a class="btn" href="https://linkedin.com/in/aishwarya-k-s" rel="noopener">linkedin.com/in/aishwarya-k-s</a>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Aishwarya K S · Abu Dhabi, UAE</div></footer>
+</div>
+
+<script>
+var Q=[
+{q:"Which clients have unpaid invoices?",sql:"<b>SELECT</b> c.Name, <b>SUM</b>(i.Amount) <b>AS</b> Outstanding\n<b>FROM</b> Invoices i\n<b>JOIN</b> Clients c <b>ON</b> c.Id = i.ClientId\n<b>WHERE</b> i.Status = 'Unpaid'\n<b>GROUP BY</b> c.Name;",cols:["Name","Outstanding"],rows:[["Client A","4,200"],["Client B","1,850"],["Client C","920"]]},
+{q:"How many records were closed each month?",sql:"<b>SELECT</b> <b>FORMAT</b>(ClosedOn, 'yyyy-MM') <b>AS</b> Month, <b>COUNT</b>(*) <b>AS</b> Closed\n<b>FROM</b> Workflows\n<b>WHERE</b> ClosedOn <b>IS NOT NULL</b>\n<b>GROUP BY</b> <b>FORMAT</b>(ClosedOn, 'yyyy-MM');",cols:["Month","Closed"],rows:[["2026-09","38"],["2026-10","45"],["2026-11","52"]]},
+{q:"Top 3 expense categories this year",sql:"<b>SELECT TOP</b> 3 Category, <b>SUM</b>(Amount) <b>AS</b> Total\n<b>FROM</b> Expenses\n<b>WHERE</b> <b>YEAR</b>(PostedOn) = <b>YEAR</b>(<b>GETDATE</b>())\n<b>GROUP BY</b> Category\n<b>ORDER BY</b> Total <b>DESC</b>;",cols:["Category","Total"],rows:[["Payroll","61,400"],["Software","12,300"],["Travel","7,950"]]}
+];
+function show(i){
+  var d=Q[i],b=document.querySelectorAll("#qs button");
+  b.forEach(function(x,j){x.setAttribute("aria-pressed",j===i?"true":"false")});
+  document.getElementById("sql").innerHTML=d.sql;
+  var h="<table><thead><tr>"+d.cols.map(function(c,k){return "<th"+(k?" class='n'":"")+">"+c+"</th>"}).join("")+"</tr></thead><tbody>"+
+  d.rows.map(function(r){return "<tr>"+r.map(function(c,k){return "<td"+(k?" class='n'":"")+">"+c+"</td>"}).join("")+"</tr>"}).join("")+"</tbody></table>";
+  document.getElementById("res").innerHTML=h;
+}
+var box=document.getElementById("qs");
+Q.forEach(function(d,i){var b=document.createElement("button");b.type="button";b.textContent=d.q;b.onclick=function(){show(i)};box.appendChild(b)});
+show(0);
+</script>
+</body>
+</html>
